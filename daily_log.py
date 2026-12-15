@@ -8,7 +8,7 @@ IST = ZoneInfo("Asia/Kolkata")
 now = datetime.now(IST)
 
 # Randomly choose between 1 and 10
-commit_count = random.randint(1, 10)
+commit_count = random.randint(1, 6)
 
 # Unique folder for every workflow execution
 run_id = now.strftime("%Y-%m-%d-%H-%M-%S")
